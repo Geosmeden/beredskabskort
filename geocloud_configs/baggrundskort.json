@@ -97,10 +97,31 @@
 		{
             "type": "wms",
             "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=Zt02Ykab6kqUQZDZO36dksGBb4tQyMvO5udJGYbVTebbMr5vx1Y7PoEcdevFIuXZVBHsAmTiceUSNzonAMQHugYFsvlzpicLp",
+            "layers": ["geodanmark_2025_12_5cm"],
+            "id": "orto_foraar_2025_vejnavn",
+            "name": "Luftfoto 2025",
+            "description": "Ortofoto 2025",
+            "attribution": "GeoDanmark",
+            "minZoom": 4,
+            "maxZoom": 22,
+            "maxNativeZoom": 22,
+            "overlays": [
+                {
+                   "type": "wms",
+                    "url": "https://api.dataforsyningen.dk/wms/forvaltning2?token=a402e4600766d133387084ed0abce3d4",
+                    "layers": ["Vejnavne_ortofoto"],
+                    "transparent": true,
+                    "format": "image/png"
+                }
+             ]
+    	},
+		{
+            "type": "wms",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=Zt02Ykab6kqUQZDZO36dksGBb4tQyMvO5udJGYbVTebbMr5vx1Y7PoEcdevFIuXZVBHsAmTiceUSNzonAMQHugYFsvlzpicLp",
             "layers": ["geodanmark_2024_12_5cm"],
             "id": "orto_foraar_2024_vejnavn",
             "name": "Luftfoto 2024",
-            "description": "Luftfoto 2024",
+            "description": "Ortofoto 2024",
             "attribution": "GeoDanmark",
             "minZoom": 4,
             "maxZoom": 22,
@@ -121,7 +142,7 @@
             "layers": ["geodanmark_2023_12_5cm"],
             "id": "orto_foraar_2023_vejnavn",
             "name": "Luftfoto 2023",
-            "description": "Luftfoto 2023",
+            "description": "Ortofoto 2023",
             "attribution": "GeoDanmark",
             "minZoom": 4,
             "maxZoom": 22,
@@ -142,7 +163,7 @@
             "layers": ["geodanmark_2022_12_5cm"],
             "id": "orto_foraar_2022_vejnavn",
             "name": "Luftfoto 2022",
-            "description": "Luftfoto 2022",
+            "description": "Ortofoto 2022",
             "attribution": "GeoDanmark",
             "minZoom": 4,
             "maxZoom": 22,
