@@ -65,6 +65,7 @@
             "name": "GeoDK Baggrundskort",
             "description": "GeoDanmark sagsbehandlings kort fra kortforsyningen, det officielle kort til sagsbehandling, kortet opdateres løbende.",
             "attribution": "GeoDanmark",
+			"singletile": "true",
             "minZoom": 4,
             "maxZoom": 22,
             "maxNativeZoom": 22
