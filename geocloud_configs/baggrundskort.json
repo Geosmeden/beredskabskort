@@ -72,7 +72,9 @@
 		{
             "type": "wms",
             "url": "https://wms.datafordeler.dk/Dkskaermkort/topo_skaermkort/1.0.0/wms?apikey=MQJdBKjzHzSS65PI5o4imXe1be0a7W94BEYLgB603VElHCZcxtVOePhmBQLOVQk6w3auSj4Y6bkLO3M7yWPwh4q34Ff3EbuAJ",
-            "layers": [dtk_skaermkort_daempet],
+            "layers": [
+				dtk_skaermkort_daempet
+			],
             "id": "dtk_skaermkort_daempet",
             "name": "Skærmkort dæmpet",
             "description": "Skærmkort dæmpet",
