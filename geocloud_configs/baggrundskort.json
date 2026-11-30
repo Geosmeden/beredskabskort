@@ -109,6 +109,19 @@
                 }
              ]
         },
+ 		{
+            "type": "XYZ",
+            "url": "https://wmts.datafordeler.dk/GeoDanmarkOrto/orto_foraar_webm/1.0.0/WMTS?apikey=Zt02Ykab6kqUQZDZO36dksGBb4tQyMvO5udJGYbVTebbMr5vx1Y7PoEcdevFIuXZVBHsAmTiceUSNzonAMQHugYFsvlzpicLp&service=WMTS&request=GetTile&version=1.0.0&layer=orto_foraar_webm&style=default&format=image/jpeg&tilematrixset=GoogleMapsCompatible&tilematrix={z}&tilerow={y}&tilecol={x}",
+            "id": "orto_foraar_wmts",
+            "name": "GeoDanmark nyeste ortofoto, tileset",
+            "description": "skob OSM nat",
+            "attribution": "&copy; Ortofoto: GeoDanmark",
+            "minZoom": 1,
+            "maxZoom": 21,
+            "maxNativeZoom": 21
+        },
+
+	
 		{
             "type": "wms",
             "url": "https://api.dataforsyningen.dk/wms/orto_foraar_DAF?version=1.1.1&token=a402e4600766d133387084ed0abce3d4",
