@@ -8,29 +8,15 @@
             "thumbnail": "https://raw.githubusercontent.com/Geosmeden/beredskabskort/master/baggrundskort_ikoner/osm.png"
         },
         {
-            "type": "wms",
-            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=Zt02Ykab6kqUQZDZO36dksGBb4tQyMvO5udJGYbVTebbMr5vx1Y7PoEcdevFIuXZVBHsAmTiceUSNzonAMQHugYFsvlzpicLp",
-            "layers": [
-                "orto_foraar"
-            ],
-            "inDrawer": true,
-            "thumbnail": "https://raw.githubusercontent.com/Geosmeden/beredskabskort/master/baggrundskort_ikoner/ortofoto.png",
-            "id": "orto_foraar",
+            "type": "XYZ",
+            "url": "https://wmts.datafordeler.dk/GeoDanmarkOrto/orto_foraar_webm/1.0.0/WMTS?apikey=Zt02Ykab6kqUQZDZO36dksGBb4tQyMvO5udJGYbVTebbMr5vx1Y7PoEcdevFIuXZVBHsAmTiceUSNzonAMQHugYFsvlzpicLp&service=WMTS&version=1.0.0&layer=orto_foraar_webm&style=default&format=image/jpeg&tilematrixset=DFD_GoogleMapsCompatible&request=GetTile&tilematrix={z}&tilerow={y}&tilecol={x}",
+            "id": "orto_foraar_wmts",
             "name": "Luftfoto, nyeste",
-            "description": "GeoDanmark nyeste ortofoto.",
-            "attribution": "Ortofoto: GeoDanmark",
-            "minZoom": 4,
-            "maxZoom": 22,
-            "maxNativeZoom": 20,
-            "overlays": [
-                {
-                   "type": "wms",
-                    "url": "https://api.dataforsyningen.dk/wms/forvaltning2?token=a402e4600766d133387084ed0abce3d4",
-                    "layers": ["Vejnavne_ortofoto"],
-                    "transparent": true,
-                    "format": "image/png"
-                }
-             ]
+            "description": "GeoDanmark nyeste ortofoto",
+            "attribution": "&copy; Ortofoto: GeoDanmark",
+            "minZoom": 1,
+            "maxZoom": 21,
+            "maxNativeZoom": 21
         },
 		{
             "type": "XYZ",
@@ -96,36 +82,11 @@
             "maxNativeZoom": 18
         },
         {
-            "type": "wms",
-            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=Zt02Ykab6kqUQZDZO36dksGBb4tQyMvO5udJGYbVTebbMr5vx1Y7PoEcdevFIuXZVBHsAmTiceUSNzonAMQHugYFsvlzpicLp",
-            "layers": [
-                "orto_foraar"
-            ],
-            "inDrawer": true,
-            "thumbnail": "https://raw.githubusercontent.com/Geosmeden/beredskabskort/master/baggrundskort_ikoner/ortofoto.png",
-            "id": "orto_foraar",
-            "name": "Luftfoto, nyeste",
-            "description": "GeoDanmark nyeste ortofoto.",
-            "attribution": "Ortofoto: GeoDanmark",
-            "minZoom": 4,
-            "maxZoom": 22,
-            "maxNativeZoom": 20,
-            "overlays": [
-                {
-                   "type": "wms",
-                    "url": "https://api.dataforsyningen.dk/wms/forvaltning2?token=a402e4600766d133387084ed0abce3d4",
-                    "layers": ["Vejnavne_ortofoto"],
-                    "transparent": true,
-                    "format": "image/png"
-                }
-             ]
-        },
- 		{
             "type": "XYZ",
             "url": "https://wmts.datafordeler.dk/GeoDanmarkOrto/orto_foraar_webm/1.0.0/WMTS?apikey=Zt02Ykab6kqUQZDZO36dksGBb4tQyMvO5udJGYbVTebbMr5vx1Y7PoEcdevFIuXZVBHsAmTiceUSNzonAMQHugYFsvlzpicLp&service=WMTS&version=1.0.0&layer=orto_foraar_webm&style=default&format=image/jpeg&tilematrixset=DFD_GoogleMapsCompatible&request=GetTile&tilematrix={z}&tilerow={y}&tilecol={x}",
             "id": "orto_foraar_wmts",
-            "name": "Luftfoto, nyeste tilet",
-            "description": "GeoDanmark nyeste ortofoto, tileset",
+            "name": "Luftfoto, nyeste",
+            "description": "GeoDanmark nyeste ortofoto",
             "attribution": "&copy; Ortofoto: GeoDanmark",
             "minZoom": 1,
             "maxZoom": 21,
