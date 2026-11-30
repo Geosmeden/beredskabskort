@@ -9,7 +9,7 @@
         },
         {
             "type": "wms",
-            "url": "https://api.dataforsyningen.dk/wms/orto_foraar_DAF?version=1.1.1&token=a402e4600766d133387084ed0abce3d4",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=Zt02Ykab6kqUQZDZO36dksGBb4tQyMvO5udJGYbVTebbMr5vx1Y7PoEcdevFIuXZVBHsAmTiceUSNzonAMQHugYFsvlzpicLp",
             "layers": [
                 "orto_foraar"
             ],
