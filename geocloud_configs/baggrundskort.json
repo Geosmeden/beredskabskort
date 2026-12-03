@@ -19,7 +19,7 @@
             "maxNativeZoom": 21,
             "inDrawer": true,
             "thumbnail": "https://raw.githubusercontent.com/Geosmeden/beredskabskort/master/baggrundskort_ikoner/ortofoto.png",
-			"overlays": [
+            "overlays": [
                 {
                    "type": "wms",
                     "url": "https://api.dataforsyningen.dk/wms/forvaltning2?token=a402e4600766d133387084ed0abce3d4",
@@ -28,7 +28,7 @@
                     "format": "image/png"
                 }
              ]
-        },
+    	},
 		{
             "type": "XYZ",
             "url": "https://tiles1-bc7b4da77e971c12cb0e069bffcf2771.skobblermaps.com/TileService/tiles/2.0/01021113210/2/{z}/{x}/{y}.png",
@@ -102,7 +102,7 @@
             "minZoom": 1,
             "maxZoom": 21,
             "maxNativeZoom": 21,
-			"overlays": [
+            "overlays": [
                 {
                    "type": "wms",
                     "url": "https://api.dataforsyningen.dk/wms/forvaltning2?token=a402e4600766d133387084ed0abce3d4",
@@ -111,7 +111,7 @@
                     "format": "image/png"
                 }
              ]
-        },
+    	},
 		{
             "type": "wms",
             "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=Zt02Ykab6kqUQZDZO36dksGBb4tQyMvO5udJGYbVTebbMr5vx1Y7PoEcdevFIuXZVBHsAmTiceUSNzonAMQHugYFsvlzpicLp",
