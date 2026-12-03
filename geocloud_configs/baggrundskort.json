@@ -19,6 +19,15 @@
             "maxNativeZoom": 21,
             "inDrawer": true,
             "thumbnail": "https://raw.githubusercontent.com/Geosmeden/beredskabskort/master/baggrundskort_ikoner/ortofoto.png"
+			"overlays": [
+                {
+                   "type": "wms",
+                    "url": "https://api.dataforsyningen.dk/wms/forvaltning2?token=a402e4600766d133387084ed0abce3d4",
+                    "layers": ["Vejnavne_ortofoto"],
+                    "transparent": true,
+                    "format": "image/png"
+                }
+             ]
         },
 		{
             "type": "XYZ",
