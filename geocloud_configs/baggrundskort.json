@@ -102,6 +102,15 @@
             "minZoom": 1,
             "maxZoom": 21,
             "maxNativeZoom": 21
+			"overlays": [
+                {
+                   "type": "wms",
+                    "url": "https://api.dataforsyningen.dk/wms/forvaltning2?token=a402e4600766d133387084ed0abce3d4",
+                    "layers": ["Vejnavne_ortofoto"],
+                    "transparent": true,
+                    "format": "image/png"
+                }
+             ]
         },
 		{
             "type": "wms",
