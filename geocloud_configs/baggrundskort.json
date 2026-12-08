@@ -15,8 +15,8 @@
             "description": "GeoDanmark nyeste ortofoto",
             "attribution": "&copy; Ortofoto: GeoDanmark",
             "minZoom": 1,
-            "maxZoom": 25,
-            "maxNativeZoom": 25,
+            "maxZoom": 30,
+            "maxNativeZoom": 20,
             "inDrawer": true,
             "thumbnail": "https://raw.githubusercontent.com/Geosmeden/beredskabskort/master/baggrundskort_ikoner/ortofoto.png",
             "overlays": [
